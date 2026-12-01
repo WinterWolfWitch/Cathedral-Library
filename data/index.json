@@ -89,6 +89,17 @@
       "sha": "3af422db75168145"
     },
     {
+      "id": "a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "description": "",
+      "filename": "A Tale of Two Cities -- Charles Dickens.epub",
+      "totalWords": 139053,
+      "totalPages": 140,
+      "totalChapters": 47,
+      "sha": "17c97f9b10a8a2e0"
+    },
+    {
       "id": "a-wizard-of-earthsea",
       "title": "A Wizard of Earthsea",
       "author": "Ursula K. Le Guin",
@@ -373,6 +384,17 @@
       "totalPages": 325,
       "totalChapters": 65,
       "sha": "9592068ef28a6614"
+    },
+    {
+      "id": "great-expectations",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "description": "",
+      "filename": "Great Expectations -- Charles Dickens -- 1861.epub",
+      "totalWords": 184591,
+      "totalPages": 185,
+      "totalChapters": 59,
+      "sha": "b346d33a51153cfa"
     },
     {
       "id": "i-am-a-strange-loop",
@@ -1145,5 +1167,5 @@
       "sha": "1e53f6e0071c06d2"
     }
   ],
-  "updatedAt": "2026-11-25T09:45:59.340Z"
+  "updatedAt": "2026-12-01T09:08:18.024Z"
 }
